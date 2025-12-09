@@ -107,6 +107,10 @@ Here's a list of ports to other text editors and applications. The original Vim 
 
 - [Nathan Wykes' port](https://github.com/nwykes/gruvbox-taskpaper-theme)
 
+### Taskwarrior
+
+- [Sumeet Saini's port](https://github.com/kungfusaini/taskwarrior-gruvbox)
+
 ### Tilix terminal
 
 - [Michael Thessel's port](https://github.com/MichaelThessel/tilix-gruvbox)
